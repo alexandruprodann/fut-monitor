@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         FUT Monitor
-// @version      2.3
+// @version      2.4
 // @description  FUT Monitor + Tools (Player selector, Price setter, Wait presets)
 // @match        *://*.ea.com/*web-app*
-// @updateURL    https://github.com/alexandruprodann/fut-monitor/raw/refs/heads/main/FUT%20Monitor-2.2.user.js
-// @downloadURL  https://github.com/alexandruprodann/fut-monitor/raw/refs/heads/main/FUT%20Monitor-2.2.user.js
+// @updateURL    https://github.com/alexandruprodann/fut-monitor/raw/refs/heads/main/FUT%20Monitor.user.js
+// @downloadURL  https://github.com/alexandruprodann/fut-monitor/raw/refs/heads/main/FUT%20Monitor.user.js
 // @run-at       document-idle
 // ==/UserScript==
 
